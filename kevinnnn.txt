@@ -1,0 +1,47 @@
+`´<!DOCTYPE html>
+<html>
+<head>
+<title> Pagina de Futbol </title>
+<style>
+body{
+    margin:0;
+    text-align:center;
+    color:blue;
+    font-family:Arial;
+    font-size:80px;
+    background-color:red;
+}
+.menu{
+    background-color:darkgreen;
+    padding:20px;
+}
+
+.boton{
+    padding:10px 20px;
+    margin:5px;
+    font-size:18px;
+    background-color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:red;
+    color:white;
+}
+
+</style>
+
+</head>
+<body style="margin:0;text-align:center;color:white;font-family:Arial;font-size;80px;background-color:green;">
+<div style="background-color:darkgreen; padding:20px; font-size:30px;>
+       Aqui iran los Botones
+</div>
+<br>
+Pagina de Futbol
+<br> <br>
+<img src="kevin.png" width="900";>
+</br>
+</body>
+</html>
